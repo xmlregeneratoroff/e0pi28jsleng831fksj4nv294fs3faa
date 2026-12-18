@@ -302,7 +302,7 @@ def parse_collections_from_html(html_content):
                             logger.warning(f"Неизвестный формат пути изображения: {image_path}")
                 
                 # Производитель (описание)
-                description = f"{name} в интернет-магазине i sosna"
+                description = f"{name} в магазине Гармония дерева"
                 description_elem = item.select_one('.series-brand__title')
                 if description_elem:
                     manufacturer_text = description_elem.get_text(strip=True)
@@ -312,13 +312,13 @@ def parse_collections_from_html(html_content):
                             collection_name = name
                             if 'тадорна' in name.lower():
                                 name = f"Мебель из березы коллекции {collection_name}, {manufacturer}"
-                                description = f"Мебель из березы {collection_name} от {manufacturer} в интернет-магазине i sosna"
+                                description = f"Мебель из березы {collection_name} от {manufacturer} в магазине Гармония дерева"
                             elif '38 попугаев' in manufacturer.lower():
                                 name = f"Детская мебель коллекции {collection_name}, {manufacturer}"
-                                description = f"Детская мебель {collection_name} от {manufacturer} в интернет-магазине i sosna"
+                                description = f"Детская мебель {collection_name} от {manufacturer} в магазине Гармония дерева"
                             else:
                                 name = f"Мебель из массива дерева коллекции {collection_name}, {manufacturer}"
-                                description = f"Мебель из массива дерева {collection_name} от {manufacturer} в интернет-магазине i sosna"
+                                description = f"Мебель из массива дерева {collection_name} от {manufacturer} в магазине Гармония дерева"
                 
                 collections[name] = {
                     'id': idx,
