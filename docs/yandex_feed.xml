@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18T16:52:58+03:00">
+<yml_catalog date="2026-12-18T20:57:52+03:00">
   <shop>
     <name>Гармония дерева</name>
     <company>ООО Гармония дерева</company>
@@ -29157,24 +29157,6 @@
         <param name="Коллекция">Скандия</param>
         <oldprice>108200</oldprice>
       </offer>
-      <offer id="160556" available="true" group_id="160556">
-        <url>https://i-sosna.ru/catalog/krovati_iz_dereva/krovat_skandiya_dvoynaya_s_nizkoy_spinkoy/</url>
-        <price>88560</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>406</categoryId>
-        <picture>https://i-sosna.ru/upload/iblock/8d4/8d4c998f9506fddee7e396b5080a697f.jpeg</picture>
-        <name>Кровать Скандия двойная с низкой спинкой</name>
-        <model>Кровать Скандия двойная с низкой спинкой</model>
-        <vendor>Скандия</vendor>
-        <description>Натуральная мебель из массива. Дополнительная гарантия 1 год. Гарантия лучшей цены.</description>
-        <sales_notes>Доставка по всей России бесплатно</sales_notes>
-        <param name="Ширина" unit="см">0</param>
-        <param name="Высота" unit="см">0</param>
-        <param name="Глубина" unit="см">0</param>
-        <param name="Материал">Массив сосны</param>
-        <param name="Коллекция">Скандия</param>
-        <oldprice>147600</oldprice>
-      </offer>
       <offer id="160557" available="true" group_id="160557">
         <url>https://i-sosna.ru/catalog/vitriny/vitrina_baltika_10_1_r_pravaya/</url>
         <price>40630</price>
@@ -29373,21 +29355,6 @@
         <sales_notes>Доставка по всей России бесплатно</sales_notes>
         <param name="Коллекция">Гарнитуры</param>
       </offer>
-      <offer id="160656" available="true" group_id="160656">
-        <url>https://i-sosna.ru/catalog/matrasy_prime_balance/matras_balance_lux/</url>
-        <price>13070</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>650</categoryId>
-        <picture>https://i-sosna.ru/upload/iblock/a38/a38e278fb34fd42d2e8372ff6c7260fc.jpeg</picture>
-        <name>Матрас Balance Lux</name>
-        <model>Матрас Balance Lux</model>
-        <vendor>Аскона</vendor>
-        <description>Натуральная мебель из массива. Дополнительная гарантия 1 год. Гарантия лучшей цены.</description>
-        <sales_notes>Доставка по всей России бесплатно</sales_notes>
-        <param name="Ширина" unit="см">0</param>
-        <param name="Высота" unit="см">0</param>
-        <param name="Глубина" unit="см">0</param>
-      </offer>
       <offer id="160720" available="true" group_id="160720">
         <url>https://i-sosna.ru/catalog/komody_i_tumby/krysha_tk_450_820/</url>
         <price>7170</price>
@@ -29575,23 +29542,6 @@
         <param name="Материал">Массив бука</param>
         <param name="Коллекция">Римини</param>
       </offer>
-      <offer id="160831" available="true" group_id="160831">
-        <url>https://i-sosna.ru/catalog/shkafy_raspashnye/shkaf_rimini_3_kh_stv/</url>
-        <price>136250</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>467</categoryId>
-        <picture>https://i-sosna.ru/upload/iblock/8ff/8ff55231c79b06f0b1cd4a1fefe7d6ea.jpeg</picture>
-        <name>Шкаф "Римини" 3-х ств.</name>
-        <model>Шкаф "Римини" 3-х ств.</model>
-        <vendor>Муромские мастера</vendor>
-        <description>Натуральная мебель из массива. Дополнительная гарантия 1 год. Гарантия лучшей цены.</description>
-        <sales_notes>Доставка по всей России бесплатно</sales_notes>
-        <param name="Ширина" unit="см">150</param>
-        <param name="Высота" unit="см">228</param>
-        <param name="Глубина" unit="см">65</param>
-        <param name="Материал">Массив бука</param>
-        <param name="Коллекция">Римини</param>
-      </offer>
       <offer id="160832" available="true" group_id="160832">
         <url>https://i-sosna.ru/catalog/shkafy_raspashnye/shkaf_rimini_4_kh_stv/</url>
         <price>174900</price>
@@ -29704,22 +29654,6 @@
         <param name="Ширина" unit="см">0</param>
         <param name="Высота" unit="см">0</param>
         <param name="Глубина" unit="см">0</param>
-      </offer>
-      <offer id="161221" available="true" group_id="161221">
-        <url>https://i-sosna.ru/catalog/shkafy/shkaf_dvukhdvernyy_oskar_2_ya_s_yashchikami_obrazets/</url>
-        <price>40200</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>463</categoryId>
-        <picture>https://i-sosna.ru/upload/iblock/8a1/8a1aed5fa4659fbb929c7642bbecd322.jpg</picture>
-        <name>Шкаф двухдверный "Оскар-2 я" с ящиками (образец)</name>
-        <model>Шкаф двухдверный "Оскар-2 я" с ящиками (образец)</model>
-        <description>Натуральная мебель из массива. Дополнительная гарантия 1 год. Гарантия лучшей цены.</description>
-        <sales_notes>Доставка по всей России бесплатно</sales_notes>
-        <param name="Ширина" unit="см">80</param>
-        <param name="Высота" unit="см">190</param>
-        <param name="Глубина" unit="см">60</param>
-        <param name="Материал">массив сосны</param>
-        <oldprice>50250</oldprice>
       </offer>
       <offer id="161220" available="true" group_id="161220">
         <url>https://i-sosna.ru/catalog/shkafy/shkaf_platyanoy_s_3_yashchikami_kosta_blanka_obrazets/</url>
